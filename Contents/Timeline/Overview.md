@@ -1,6 +1,6 @@
 **Timeline of Events in Gongalla Gaol**
 
-Of course, Gongalla Gaol accumulates history since its construction by the Eternal Empire. This long history can be roughly divided into three eras, as far as we know, and includes events from outside of Gongalla.
+Like every other realities where time exists and flows, Gongalla Gaol accumulates history since its construction by the Eternal Empire. This long history can be roughly divided into three eras, as far as we know, and includes events from outside of Gongalla.
 
 **Table of Contents**
 
