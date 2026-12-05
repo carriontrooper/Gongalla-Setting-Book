@@ -4,7 +4,7 @@ Like every other realities where time exists and flows, Gongalla Gaol accumulate
 
 **Table of Contents**
 
-**Pre-Gongalla Era:**
+**Pre-Gongalla:**
 
 - Rise of the Eternal Empire
 - Discovery of Trans-Reality Travel technology
